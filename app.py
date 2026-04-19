@@ -46,8 +46,8 @@ def calculate_iou(box1, box2):
 
 def send_telegram_alert(image_path):
 
-    TOKEN = "8777676435:AAFLUplosQFksx9qOPAEFpj5AbscUGONjDs"
-    CHAT_ID = "5456790865"
+    TOKEN = "nnnnnnnn"
+    CHAT_ID = "nnnnnnn"
 
     url = f"https://api.telegram.org/bot{TOKEN}/sendPhoto"
 
